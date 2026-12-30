@@ -1,0 +1,35 @@
+/* PRAYER REQUEST PAGE — matches the site's warm cream and taupe palette. */
+html,body{width:100%;height:100%;margin:0}
+*{box-sizing:border-box}
+body.prayer-page{min-height:100vh;overflow:hidden;color:#34291f;background:radial-gradient(ellipse at 73% 20%,rgba(255,255,255,.55),transparent 37%),radial-gradient(ellipse at 18% 78%,rgba(197,166,137,.18),transparent 42%),linear-gradient(125deg,#e8d9c5 0%,#ddc9b0 48%,#eee2d2 100%);font-family:'DM Sans',sans-serif}
+.prayer-photo{position:fixed;z-index:2;top:0;bottom:0;left:0;width:36%;height:100vh;height:100dvh;overflow:hidden;isolation:isolate;background:#9c8268;border-radius:0 44% 44% 0 / 0 50% 50% 0;box-shadow:18px 0 45px rgba(64,47,29,.12)}
+.prayer-photo img{position:absolute;z-index:-2;inset:0;display:block;width:100%;height:100%;object-fit:cover;object-position:center}
+.prayer-photo-overlay{position:absolute;z-index:-1;inset:0;pointer-events:none;background:linear-gradient(180deg,rgba(25,19,13,.10),rgba(25,19,13,.20)),linear-gradient(0deg,rgba(25,19,13,.15),transparent 65%)}
+.prayer-right-panel{position:fixed;top:0;right:0;width:64%;height:100vh;height:100svh;overflow-y:auto;overflow-x:hidden;padding:30px clamp(25px,4vw,62px) 42px;color:#34291f;background:transparent;scrollbar-width:thin;scrollbar-color:rgba(116,86,59,.32) transparent;z-index:1}
+.prayer-right-panel::-webkit-scrollbar{width:7px}.prayer-right-panel::-webkit-scrollbar-track{background:transparent}.prayer-right-panel::-webkit-scrollbar-thumb{background:rgba(116,86,59,.30);border-radius:20px}
+.prayer-nav{width:100%;max-width:920px;min-height:58px;margin:0 auto;padding:16px 5px 18px;display:flex;align-items:center;justify-content:space-evenly;flex-wrap:wrap;gap:11px clamp(8px,1.1vw,18px);border-top:1px solid rgba(105,77,51,.28);border-bottom:1px solid rgba(105,77,51,.28)}
+.prayer-nav a{color:#fffaf0;text-decoration:none;font-family:'DM Sans',sans-serif;font-size:clamp(9px,.86vw,13px);font-weight:700;letter-spacing:.025em;white-space:nowrap;text-shadow:0 1px 8px rgba(77,55,35,.20);transition:color .3s ease,transform .3s ease,opacity .3s ease}
+.prayer-nav a:hover,.prayer-nav a:focus-visible{color:#75543a;transform:translateY(-2px);outline:none}.prayer-nav a[aria-current=page]{color:#75543a}
+.prayer-content{width:min(100%,790px);margin:25px auto 0}
+.prayer-heading{margin:0 0 11px;color:#a38872;text-align:center;font-family:'Berkshire Swash',cursive;font-size:clamp(27px,2.5vw,36px);font-weight:600;line-height:1.25}
+.prayer-intro{min-height:22px;margin:0 auto 18px;color:#34291f;text-align:center;font-size:clamp(13px,1.05vw,15px);font-weight:500;line-height:1.6}
+.prayer-form{width:100%;padding:17px 18px 15px;border:1px solid rgba(255,255,255,.65);border-radius:15px;background:transparent;box-shadow:0 13px 34px rgba(93,68,43,.075),inset 0 1px 0 rgba(255,255,255,.45)}
+.prayer-fields{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:11px 13px}
+.prayer-fields input,.prayer-fields select,.prayer-fields textarea{display:block;width:100%;min-width:0;min-height:43px;padding:11px 13px;border:1px solid rgba(128,99,77,.27);border-radius:8px;background:rgba(255,250,240,.16);color:#34291f;font:500 13px 'DM Sans',sans-serif;outline:none;transition:border-color .28s ease,box-shadow .28s ease,background .28s ease,transform .28s ease}
+.prayer-fields input::placeholder,.prayer-fields textarea::placeholder{color:rgba(89,71,55,.72);opacity:1}
+.prayer-fields select{color:rgba(89,71,55,.83);appearance:auto;cursor:pointer}
+.prayer-fields select:valid{color:#34291f}.prayer-fields textarea{grid-column:1/-1;min-height:86px;resize:vertical}
+.prayer-fields input:focus,.prayer-fields select:focus,.prayer-fields textarea:focus{border-color:rgba(163,136,114,.85);background:rgba(255,250,240,.34);box-shadow:0 0 0 3px rgba(163,136,114,.12),0 5px 15px rgba(93,68,43,.055);transform:translateY(-1px)}
+.prayer-options{display:grid;gap:10px;margin:16px 2px 15px}
+.prayer-check{display:flex;align-items:flex-start;gap:9px;color:#594737;font-size:12px;font-weight:500;line-height:1.55;cursor:pointer}
+.prayer-check input{width:15px;height:15px;flex:0 0 15px;margin:1px 0 0;accent-color:#a38872;cursor:pointer}
+.prayer-actions{display:flex;justify-content:center;gap:12px;margin-top:5px}
+.prayer-button{min-width:104px;padding:10px 23px;border:1px solid rgba(128,99,77,.38);border-radius:22px;color:#75543a;background:rgba(255,250,240,.28);font:600 13px 'DM Sans',sans-serif;letter-spacing:.025em;cursor:pointer;box-shadow:0 5px 15px rgba(93,68,43,.055),inset 0 1px 0 rgba(255,255,255,.55);transition:transform .3s ease,color .3s ease,background .3s ease,border-color .3s ease,box-shadow .3s ease}
+.prayer-button:hover,.prayer-button:focus-visible{transform:translateY(-2px);color:#fffaf0;background:#a38872;border-color:#a38872;box-shadow:0 9px 20px rgba(93,68,43,.14);outline:none}
+.prayer-list-link{margin:20px 0 5px;text-align:center;color:#594737;font-size:13px;font-weight:500;line-height:1.7}
+.prayer-click-link{position:relative;display:inline-block;margin-left:3px;padding:3px 10px;border:1px solid rgba(128,99,77,.32);border-radius:18px;color:#75543a;text-decoration:none;background:rgba(255,250,240,.22);font-weight:600;transition:transform .3s ease,background .3s ease,color .3s ease,box-shadow .3s ease}
+.prayer-click-link:hover,.prayer-click-link:focus-visible{transform:translateY(-2px);color:#fffaf0;background:#a38872;box-shadow:0 7px 17px rgba(93,68,43,.12);outline:none}
+.prayer-footnote{margin:0;text-align:center;color:rgba(89,71,55,.76);font-size:11px;font-weight:500;letter-spacing:.015em}
+@media(max-width:900px) and (min-width:601px){.prayer-photo{width:35%}.prayer-right-panel{width:65%;padding:24px 20px 34px}.prayer-nav{gap:10px 9px}.prayer-nav a{font-size:9px}.prayer-content{margin-top:22px}.prayer-form{padding:14px}.prayer-fields{gap:9px}.prayer-fields input,.prayer-fields select,.prayer-fields textarea{padding:10px;font-size:12px}}
+@media(max-width:600px){body.prayer-page{height:auto;min-height:100%;overflow:auto}.prayer-photo{position:relative;inset:auto;width:92%;height:48svh;min-height:280px;max-height:440px;margin:16px auto 0;border-radius:48% 48% 0 0 / 15% 15% 0 0}.prayer-right-panel{position:relative;width:100%;height:auto;min-height:100svh;overflow:visible;padding:23px 17px 35px}.prayer-nav{justify-content:center;gap:12px 15px;padding:15px 3px}.prayer-nav a{font-size:10px}.prayer-content{margin-top:23px}.prayer-form{padding:14px 12px}.prayer-fields{grid-template-columns:1fr;gap:9px}.prayer-fields textarea{grid-column:auto}.prayer-options{margin:14px 1px}.prayer-list-link{font-size:12px}}
+@media(prefers-reduced-motion:reduce){.prayer-nav a,.prayer-fields input,.prayer-fields select,.prayer-fields textarea,.prayer-button,.prayer-click-link{transition-duration:.01ms!important}}

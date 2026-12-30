@@ -1,0 +1,179 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#cbb394">
+  <title>Hinds' Feet Ministry</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Cormorant+Garamond:wght@500;600;700&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Berkshire+Swash&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <section class="left-panel">
+    <img src="images/main4.jpg" alt="Ministry background" class="left-image">
+    <div class="image-overlay"></div>
+    <div class="title-area">
+      <h1>Hinds' Feet Ministry</h1>
+      <i></i>
+    </div>
+    <div class="whats-new">
+      <h3>What's New</h3>
+      <ul>
+        <li><a href="new-gethsemane.html">Gethsemane - Revisiting John's Cry</a></li>
+        <li><a href="new-zion.html">Whom Zion Ministers To ...</a></li>
+        <li><a href="new-mind.html">Let This Mind Be ...</a></li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- RIGHT PANEL: put your own text in the marked areas -->
+  <main class="right-panel">
+    <section class="top-verse">
+      <p>"It is God that girdeth me with strength,
+        and maketh my way perfect. He maketh my feet like hinds' feet,
+        and setteth me upon my high places."
+        Psalms 18:32-33
+      </p>
+    </section>
+
+    <nav class="right-nav" aria-label="Main navigation">
+      <a href="#">HOME</a>
+      <a href="gethsemane.html">GETHSEMANE</a>
+      <a href="library.html">LIBRARY</a>
+      <a href="songs.html">SONG</a>
+      <a href="prayer-request.html">PRAYER REQUEST</a>
+      <a href="about-us.html">ABOUT US</a>
+    </nav>
+
+    <section class="glass-card">
+      <div class="glass-card-content">
+        <div class="round-image-wrap">
+          <img src="images/newOil.png" alt="Olive oil" class="round-image">
+        </div>
+        <p>God, the ever-present Father, in us wherever we go.
+          We do not have to ask, "Where is God?"  We cannot locate God here nor there. 
+          For He is everywhere. Where is everywhere?  Anywhere we are! 
+          And when all is crumbling around us, God still Is!  So we can change the course of nature and demonstrate such a revelation of the Father in us that all creation will have to take note.
+          <br>
+          Creation is travailing, waiting to hear the words of liberty:  "Behold your God!"</p>
+        <br>
+        <h2>Prayer - The Art of Being Still</h2>
+        <p class="prayer-poem">
+        I asked The Lord, just what is prayer. <br><br>
+        He answered - Just be still.<br>
+        Be still and see my life in thee <br>
+        Aflow through heart and knee. <br>
+        Be still and see my rest unfold <br>
+        From hip bone through to thigh bone, <br>
+        From bone to bone , sinew to flesh, <br>
+        Of His life breathe afresh. <br><br>
+
+        But what oh Lord about this pain,<br>
+        I've problems to be solved.<br><br>
+
+        But don't I know all to be known? <br>
+        Have I not seen all things?<br>
+        Do I not hold the ends of time<br>
+        And all that lies between?<br>
+        My handwork there at your command,<br>
+        Resources yet untapped.<br>
+        For quietness and confidence<br>
+        Your strength they do unwrap.<br><br>
+
+        But must I Lord, not stomp this thing,<br>
+        Rebuke what's not of you?<br><br>
+
+        What's not of me? I fill all things.<br>
+        Time stops at my behest.<br>
+        I've set the bound beyond which can't<br>
+        O'erflow the wildest tempest.<br>
+        You in Me and I in you,<br>
+        Infusing every limb,<br>
+        My will being done in earthen clay,<br>
+        Your mind - my heaven – in sway.<br><br>
+
+      Be still and know …</p>
+      </div>
+    </section>
+
+    <section class="thought-invite" aria-label="Share your thoughts" id="share-your-thoughts">
+      <button class="thought-trigger" id="openThoughtModal" type="button">
+        <span>click to share your thoughts with us</span>
+        <span class="thought-arrow" aria-hidden="true">↗</span>
+      </button>
+      <p class="response-note">Please allow 24 hours for a response</p>
+      <div class="thought-rule"></div>
+    </section>
+
+    <section class="bottom-verse">
+      <p>Abide in me, and I in you.  As the branch cannot bear fruit of itself, except it abide in the vine; no more can ye, except ye abide in me. ... John 15:4</p>
+    </section>
+  </main>
+
+  <div class="thought-modal-backdrop" id="thoughtModal" aria-hidden="true">
+    <section class="thought-modal" role="dialog" aria-modal="true" aria-labelledby="thoughtModalTitle">
+      <button class="modal-close" id="closeThoughtModal" type="button" aria-label="Close dialog">&times;</button>
+      <!-- <div class="modal-eyebrow">A NOTE TO THE MINISTRY</div> -->
+      <h2 id="thoughtModalTitle">Share your thought</h2>
+      
+      <form id="thoughtForm">
+        <input id="thoughtStudy" name="study" type="text" placeholder="Study" required>
+
+        <input id="thoughtName" name="name" type="text" placeholder="Name">
+
+        <input id="thoughtEmail" name="email" type="email" placeholder="Email">
+
+        <textarea id="thoughtMessage" name="message" rows="4" placeholder="Share your thoughts with us..." required></textarea>
+
+        <div class="modal-actions">
+          <button class="modal-submit" type="submit">Submit <span>↗</span></button>
+          <button class="modal-reset" type="reset">Reset</button>
+        </div>
+      </form>
+      <p class="form-success" id="thoughtSuccess" role="status" aria-live="polite">Your thought has been submitted successfully. Thank you for sharing it with us.</p>
+    </section>
+  </div>
+
+  <script>
+    (() => {
+      const modal = document.getElementById('thoughtModal');
+      const openButton = document.getElementById('openThoughtModal');
+      const closeButton = document.getElementById('closeThoughtModal');
+      const form = document.getElementById('thoughtForm');
+      const success = document.getElementById('thoughtSuccess');
+
+      function openModal() {
+        modal.classList.add('is-open');
+        modal.setAttribute('aria-hidden', 'false');
+        document.body.classList.add('modal-open');
+        success.classList.remove('is-visible');
+        window.setTimeout(() => document.getElementById('thoughtStudy').focus(), 120);
+      }
+      function closeModal() {
+        modal.classList.remove('is-open');
+        modal.setAttribute('aria-hidden', 'true');
+        document.body.classList.remove('modal-open');
+        openButton.focus();
+      }
+
+      openButton.addEventListener('click', openModal);
+      closeButton.addEventListener('click', closeModal);
+      modal.addEventListener('click', event => { if (event.target === modal) closeModal(); });
+      document.addEventListener('keydown', event => { if (event.key === 'Escape' && modal.classList.contains('is-open')) closeModal(); });
+      form.addEventListener('reset', () => success.classList.remove('is-visible'));
+      form.addEventListener('submit', event => {
+        event.preventDefault();
+        if (!form.reportValidity()) return;
+        success.classList.add('is-visible');
+        form.reset();
+      });
+      if(window.location.hash === '#share-your-thoughts'){
+        openModal()
+      }
+    })();
+  </script>
+</body>
+</html>

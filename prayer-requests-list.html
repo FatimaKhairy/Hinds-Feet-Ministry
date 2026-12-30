@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#cbb394">
+  <title>Prayer Requests List | Hinds' Feet Ministry</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Berkshire+Swash&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="prayer-requests-list.css">
+</head>
+<body class="prayer-list-page">
+  <aside class="prayer-list-photo" aria-label="Ministry photograph">
+    <img src="images/Prayer2.jpg" alt="">
+    <div class="prayer-list-photo-overlay"></div>
+  </aside>
+
+  <main class="prayer-list-right-panel">
+    <nav class="right-nav prayer-list-nav" aria-label="Main navigation">
+      <a href="index.html">HOME</a>
+      <a href="gethsemane.html">GETHSEMANE</a>
+      <a href="library.html">LIBRARY</a>
+      <a href="songs.html">SONGS & POEMS</a>
+      <a href="prayer-request.html" aria-current="page">PRAYER REQUEST</a>
+      <a href="about-us.html">ABOUT US</a>
+    </nav>
+
+    <section class="prayer-list-content" aria-labelledby="prayer-list-title">
+      <h1 class="prayer-list-heading" id="prayer-list-title">Prayer Requests List</h1>
+      <p class="prayer-list-intro">"Where two or three are gathered I am in the midst of Thee."</p>
+
+      <div class="prayer-list-toolbar">
+        <span class="prayer-list-count" id="prayerCount">0 prayer requests</span>
+        <!-- <a class="prayer-share-link" href="prayer-request.html">Share a prayer request <span aria-hidden="true">↗</span></a> -->
+      </div>
+
+      <div class="prayer-cards" id="prayerCards" aria-live="polite">
+        <!-- Prayer request cards are created here from locally saved requests. -->
+      </div>
+
+      <template id="prayerCardTemplate">
+        <article class="prayer-card">
+          <div class="prayer-card-top">
+            <div class="prayer-author-mark" aria-hidden="true">✧</div>
+            <div class="prayer-author-details">
+              <h2 class="prayer-author"></h2>
+              <p class="prayer-location"></p>
+            </div>
+            <time class="prayer-date"></time>
+          </div>
+          <p class="prayer-message"></p>
+          <div class="prayer-card-actions">
+            <button class="prayer-like-button" type="button" aria-pressed="false"><span aria-hidden="true">♡</span> <span class="like-label">Like</span> <span class="like-count">0</span></button>
+            <button class="prayer-comment-toggle" type="button" aria-expanded="false">Comments <span class="comment-count">0</span></button>
+          </div>
+          <div class="prayer-comments" hidden>
+            <div class="prayer-comment-list"></div>
+            <form class="prayer-comment-form">
+              <input type="text" name="commenter" placeholder="Your name (optional)" aria-label="Your name (optional)">
+              <div class="prayer-comment-entry">
+                <input type="text" name="comment" placeholder="Write a kind message..." aria-label="Write a comment" required maxlength="500">
+                <button type="submit" aria-label="Post comment">Send</button>
+              </div>
+            </form>
+          </div>
+        </article>
+      </template>
+
+      <div class="prayer-empty-state" id="prayerEmptyState">
+        <!-- <div class="prayer-empty-icon" aria-hidden="true">✧</div> -->
+        <!-- <h2>There is room for your prayer here.</h2> -->
+        <p>When a request is shared with permission to post, it will appear on this page. Until then, this space is kept open for the prayers still to come.</p>
+        <a href="prayer-request.html" class="prayer-empty-button">Share a Prayer Request</a>
+      </div>
+
+      <p class="prayer-list-note">Please keep every request and comment thoughtful, kind, and respectful.</p>
+    </section>
+  </main>
+  <script src="prayer-requests-list.js"></script>
+</body>
+</html>

@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#cbb394">
+  <title>Prayer Request | Hinds' Feet Ministry</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Berkshire+Swash&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="prayer-request.css">
+</head>
+<body class="prayer-page">
+  <aside class="prayer-photo" aria-label="Prayer Request image">
+    <!-- Replace prayer-request.jpg with your own photo in the images folder. -->
+    <img src="images/Prayer2.jpg" alt="">
+    <div class="prayer-photo-overlay"></div>
+  </aside>
+
+  <main class="prayer-right-panel">
+    <nav class="right-nav prayer-nav" aria-label="Main navigation">
+      <a href="index.html">HOME</a>
+      <a href="gethsemane.html">GETHSEMANE</a>
+      <a href="library.html">LIBRARY</a>
+      <a href="songs.html">SONGS & POEMS</a>
+      <a href="prayer-request.html" aria-current="page">PRAYER REQUEST</a>
+      <a href="about-us.html">ABOUT US</a>
+    </nav>
+
+    <section class="prayer-content" aria-labelledby="prayer-title">
+      <h1 class="prayer-heading" id="prayer-title">Prayer Requests</h1>
+      <p class="prayer-intro">"The effectual, fervent prayer of a righteous man availeth much." James 5:16</p>
+
+      <form class="prayer-form" id="prayerRequestForm">
+        <div class="prayer-fields">
+          <input type="text" name="name" placeholder="Name" aria-label="Name" autocomplete="name">
+          <input type="tel" name="telephone" placeholder="Tel#" aria-label="Telephone" autocomplete="tel">
+          <input type="text" name="address" placeholder="Address" aria-label="Address" autocomplete="street-address">
+          <input type="text" name="city" placeholder="City" aria-label="City" autocomplete="address-level2">
+          <select name="state" aria-label="State" autocomplete="address-level1">
+            <option value="" selected disabled>Select your state</option>
+            <option>Alabama</option><option>Alaska</option><option>Arizona</option><option>Arkansas</option>
+            <option>California</option><option>Colorado</option><option>Connecticut</option><option>Delaware</option>
+            <option>Florida</option><option>Georgia</option><option>Hawaii</option><option>Idaho</option>
+            <option>Illinois</option><option>Indiana</option><option>Iowa</option><option>Kansas</option>
+            <option>Kentucky</option><option>Louisiana</option><option>Maine</option><option>Maryland</option>
+            <option>Massachusetts</option><option>Michigan</option><option>Minnesota</option><option>Mississippi</option>
+            <option>Missouri</option><option>Montana</option><option>Nebraska</option><option>Nevada</option>
+            <option>New Hampshire</option><option>New Jersey</option><option>New Mexico</option><option>New York</option>
+            <option>North Carolina</option><option>North Dakota</option><option>Ohio</option><option>Oklahoma</option>
+            <option>Oregon</option><option>Pennsylvania</option><option>Rhode Island</option><option>South Carolina</option>
+            <option>South Dakota</option><option>Tennessee</option><option>Texas</option><option>Utah</option>
+            <option>Vermont</option><option>Virginia</option><option>Washington</option><option>West Virginia</option>
+            <option>Wisconsin</option><option>Wyoming</option><option>Other</option>
+          </select>
+          <input type="text" name="zip" placeholder="Zip" aria-label="Zip" autocomplete="postal-code">
+          <input type="text" name="country" placeholder="Country" aria-label="Country" autocomplete="country-name">
+          <input type="email" name="email" placeholder="Email" aria-label="Email" autocomplete="email">
+          <textarea name="request" placeholder="Request" aria-label="Prayer request" rows="4"></textarea>
+        </div>
+
+        <div class="prayer-options">
+          <label class="prayer-check"><input type="checkbox" name="postRequest"><span>Would you like us to post your prayer request on our list?</span></label>
+          <label class="prayer-check"><input type="checkbox" name="mentionName"><span>Would you like us to mention your name with request?</span></label>
+        </div>
+
+        <div class="prayer-actions">
+          <button class="prayer-button prayer-submit" type="submit">Submit</button>
+          <button class="prayer-button prayer-reset" type="reset">Reset</button>
+        </div>
+      </form>
+
+      <p class="prayer-list-link">To view a list of prayer requests: <a href="prayer-requests-list.html" class="prayer-click-link">Click here</a></p>
+      <p class="prayer-footnote">Your request will be posted within 24 hours.</p>
+    </section>
+  </main>
+  <script src="prayer-request.js"></script>
+</body>
+</html>
